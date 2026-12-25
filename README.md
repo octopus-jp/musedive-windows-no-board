@@ -165,3 +165,6 @@ winget install Microsoft.DotNet.SDK.8   # 未導入なら
   - MuseDive: https://github.com/notef-neighbor/musedive-iphone
 - WindowsをBLE HIDにする手法はBleHid（abhishek-raj/windows-ble-hid、MIT）の
   実機知見を参考にしました（コードは新規作成）。
+
+
+  わからないことがあったらXで声かけてください！
