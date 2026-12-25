@@ -1,0 +1,24 @@
+# Build output
+bin/
+obj/
+publish/
+*.pdb
+*.user
+*.suo
+
+# Release archives
+*.zip
+
+# Local runtime data (trusted phones list etc.)
+trusted-phones.txt
+*.local.*
+
+# Editors / OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local publishing notes (author letter draft etc.)
+PUBLISHING.md
